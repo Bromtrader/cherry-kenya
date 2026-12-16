@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "540002740514",
+    "project_id": "cherry-kenya-push",
+    "storage_bucket": "cherry-kenya-push.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:540002740514:android:214dedd4b4549317921d7b",
+        "android_client_info": {
+          "package_name": "com.cherrykenya.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQFV_TUz3UHQveK84K51hVPsTy3b_WDy0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
